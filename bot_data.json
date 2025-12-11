@@ -1,0 +1,2300 @@
+{
+    "webhooks_perso": {
+        "Annonce": {
+            "url": "https://discord.com/api/webhooks/1448731002171297975/IcXvPAuswE67WCbss-rgXq7CqLOHqnKpcQ7keLUL2tSnuas2EGz-POFEyrATo47y8Aid",
+            "avatar_url": null,
+            "channel_id": null
+        }
+    },
+    "sanctions": [
+        [
+            "2025-11-09T20:11:55.878701+00:00",
+            "CENSURE - Utilisateur: 893052250342170636 | Auteur: 1243206708604702791 | Raison: test"
+        ],
+        [
+            "2025-11-09T20:12:04.483455+00:00",
+            "DENCENSURE - Utilisateur: 893052250342170636 | Auteur: 1243206708604702791 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-10T16:37:18.195827+00:00",
+            "UNMUTE - Utilisateur: 1208722662281445386 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-11T00:41:24.597303+00:00",
+            "CENSURE - Utilisateur: 1342603455621107724 | Auteur: 1243206708604702791 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-11T00:41:55.464548+00:00",
+            "DENCENSURE - Utilisateur: 1342603455621107724 | Auteur: 1243206708604702791 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-11T00:42:09.053069+00:00",
+            "NOTE - Utilisateur: 1342603455621107724 | Auteur: 1243206708604702791 | Contenu: Plus jamais"
+        ],
+        [
+            "2025-11-11T00:47:05.505721+00:00",
+            "NOTE - Utilisateur: 1243206708604702791 | Auteur: 1243206708604702791 | Contenu: test"
+        ],
+        [
+            "2025-11-14T15:42:24.466663+00:00",
+            "KICK - Utilisateur: 1208722662281445386 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-14T16:30:58.093572+00:00",
+            "KICK - Utilisateur: 1208722662281445386 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-17T19:15:01.152309+00:00",
+            "UNMUTE - Utilisateur: 1410868967412600892 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-18T09:12:13.548301+00:00",
+            "WARN - Utilisateur: 1247408912307851274 | Auteur: 1243206708604702791 | Raison: T'as rejoin pour chercher des dcs ?"
+        ],
+        [
+            "2025-11-18T09:12:53.868732+00:00",
+            "WARN - Utilisateur: 254981386061086721 | Auteur: 1243206708604702791 | Raison: T'as join pour chercher des dcs?"
+        ],
+        [
+            "2025-11-18T10:22:57.970166+00:00",
+            "KICK - Utilisateur: 1437355463393153089 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-18T10:33:21.196657+00:00",
+            "LOCK - Salon \ud83d\udd22\u254fcomptage verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:33:40.969566+00:00",
+            "UNLOCK - Salon \ud83d\udd22\u254fcomptage d\u00e9verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:34:48.188510+00:00",
+            "LOCK - Salon \ud83d\udd22\u254fcomptage verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:35:07.633911+00:00",
+            "MUSELIERE - Utilisateur: 1243206708604702791 | Auteur: 1342603455621107724 | Raison: Museli\u00e8re activ\u00e9e"
+        ],
+        [
+            "2025-11-18T10:35:13.896807+00:00",
+            "UNLOCK - Salon \ud83d\udd22\u254fcomptage d\u00e9verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:36:07.160192+00:00",
+            "UNMUSELIERE - Utilisateur: 1243206708604702791 | Auteur: 1243206708604702791 | Raison: Museli\u00e8re retir\u00e9e"
+        ],
+        [
+            "2025-11-18T10:44:57.251673+00:00",
+            "LOCK - Salon \ud83e\ude99\u254f\u00e9conomie verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:45:04.346633+00:00",
+            "UNLOCK - Salon \ud83e\ude99\u254f\u00e9conomie d\u00e9verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-18T10:45:33.474175+00:00",
+            "MUSELIERE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Raison: Museli\u00e8re activ\u00e9e"
+        ],
+        [
+            "2025-11-18T10:46:40.058437+00:00",
+            "UNMUSELIERE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Raison: Museli\u00e8re retir\u00e9e"
+        ],
+        [
+            "2025-11-18T10:47:14.034162+00:00",
+            "CENSURE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-18T10:47:30.460581+00:00",
+            "DENCENSURE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-18T10:48:09.320152+00:00",
+            "NOTE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Contenu: Non"
+        ],
+        [
+            "2025-11-18T11:15:22.613718+00:00",
+            "NOTE - Utilisateur: 1193132854314545274 | Auteur: 1243206708604702791 | Contenu: Possible hacker"
+        ],
+        [
+            "2025-11-18T16:09:46.223479+00:00",
+            "CENSURE - Utilisateur: 1342603455621107724 | Auteur: 1243206708604702791 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-18T16:09:51.558842+00:00",
+            "CENSURE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-18T16:10:09.333141+00:00",
+            "DENCENSURE - Utilisateur: 1342603455621107724 | Auteur: 1342603455621107724 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-18T16:10:39.954264+00:00",
+            "DENCENSURE - Utilisateur: 944011923761012867 | Auteur: 1342603455621107724 | Raison: d\u00e9sol\u00e9 du d\u00e9rangement"
+        ],
+        [
+            "2025-11-18T16:17:52.752894+00:00",
+            "CENSURE - Utilisateur: 1342603455621107724 | Auteur: 1243206708604702791 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-18T16:18:03.670493+00:00",
+            "DENCENSURE - Utilisateur: 1342603455621107724 | Auteur: 1342603455621107724 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-20T10:44:04.054252+00:00",
+            "NOTE - Utilisateur: 944011923761012867 | Auteur: 1243206708604702791 | Contenu: \u00c7a doit \u00eatre ca"
+        ],
+        [
+            "2025-11-20T16:43:54.422449+00:00",
+            "NOTE - Utilisateur: 1243206708604702791 | Auteur: 1342603455621107724 | Contenu: langage innapropri\u00e9"
+        ],
+        [
+            "2025-11-21T13:28:34.676532+00:00",
+            "LOCK - Salon \ud83d\udcac\u254fg\u00e9n\u00e9ral verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-21T13:28:40.171131+00:00",
+            "UNLOCK - Salon \ud83d\udcac\u254fg\u00e9n\u00e9ral d\u00e9verrouill\u00e9 par 1243206708604702791"
+        ],
+        [
+            "2025-11-22T14:40:15.549880+00:00",
+            "CENSURE - Utilisateur: 1208722662281445386 | Auteur: 1342603455621107724 | Raison: Censure activ\u00e9e"
+        ],
+        [
+            "2025-11-22T14:40:46.557072+00:00",
+            "DENCENSURE - Utilisateur: 1208722662281445386 | Auteur: 1342603455621107724 | Raison: Censure retir\u00e9e"
+        ],
+        [
+            "2025-11-22T14:44:00.332386+00:00",
+            "MUTE - Utilisateur: 1208722662281445386 | Auteur: 1342603455621107724 | Raison : arr\u00eate de spam sah (Timeout 28j)"
+        ],
+        [
+            "2025-11-22T14:44:10.468874+00:00",
+            "UNMUTE - Utilisateur: 1208722662281445386 | Auteur: 1243206708604702791 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-22T14:45:01.239699+00:00",
+            "MUTE - Utilisateur: 1208722662281445386 | Auteur: 1342603455621107724 | Raison : 3600s Test (Timeout 28j)"
+        ],
+        [
+            "2025-11-22T14:45:13.174897+00:00",
+            "UNMUTE - Utilisateur: 1208722662281445386 | Auteur: 1342603455621107724 | Raison: Aucune raison fournie"
+        ],
+        [
+            "2025-11-22T14:45:56.539415+00:00",
+            "TEMPMUTE - Utilisateur: 1208722662281445386 | Auteur: 1243206708604702791 | Raison : test | Expire: 2025-11-22T15:45:55.796360+00:00"
+        ],
+        [
+            "2025-11-22T23:41:59.749831+00:00",
+            "WARN - Utilisateur: 1193132854314545274 | Auteur: 1243206708604702791 | Raison: fais gaffe aux majs stp"
+        ],
+        [
+            "2025-11-23T00:01:02.500541+00:00",
+            "TEMPMUTE - Utilisateur: 1193132854314545274 | Auteur: 1243206708604702791 | Raison : # Traitre | Expire: 2025-11-23T00:01:11.410557+00:00"
+        ],
+        [
+            "2025-11-23T09:57:34.710067+00:00",
+            "MUSELIERE - Utilisateur: 1406658632258556025 | Auteur: 1243206708604702791 | Raison: Museli\u00e8re activ\u00e9e"
+        ],
+        [
+            "2025-11-23T09:57:51.322223+00:00",
+            "UNMUSELIERE - Utilisateur: 1406658632258556025 | Auteur: 1243206708604702791 | Raison: Museli\u00e8re retir\u00e9e"
+        ]
+    ],
+    "giveaways": {},
+    "rainbow_roles": {
+        "1369273866186395759": {
+            "role_id": 1441013355241279639,
+            "current_hue": 0.08000000000001133
+        }
+    },
+    "log_channels": {
+        "1369273866186395759": "1430154473732313129"
+    },
+    "mod_logs": {
+        "1369273866186395759": "1436658515228885062"
+    },
+    "msg_logs": {
+        "1369273866186395759": "1436658379304210523"
+    },
+    "join_messages": {},
+    "REACTION_MESSAGE_ID": null,
+    "EMOJI_TO_ROLE": {},
+    "bot_data": {
+        "ticket_panels": [
+            {
+                "channel_id": 1410584944576565299,
+                "message_id": 1437123585285292184,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1404126851248558251
+                ],
+                "selector_content": "[   {     \"label\": \"Partenariat -\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte moins de membres que nous.\",     \"emoji\": \"\u2796\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   },   {     \"label\": \"Partenariat +\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte plus de membres que nous..\",     \"emoji\": \"\u2795\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   } ]"
+            },
+            {
+                "channel_id": 1410188491425579161,
+                "message_id": 1437124097984434259,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1376615925318684713
+                ],
+                "selector_content": "[   {     \"label\": \"R\u00e9cup\u00e8re\",     \"description\": \"R\u00e9cup\u00e8re un lot ou giveaway.\",     \"emoji\": \"\ud83c\udf81\",     \"roles_ping_ids\": [\"1377544211221446736\", \"1399803136734138408\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544211221446736\", \"1399803136734138408\"]   },   {     \"label\": \"Organise-Animation\",     \"description\": \"Organise une animation avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544204485525514\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544204485525514\"]   },   {     \"label\": \"Organise-Giveway\",     \"description\": \"Organise un giveaway avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544207417213000\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544207417213000\"]   } ]"
+            },
+            {
+                "channel_id": 1409986128483713184,
+                "message_id": 1437127599854977244,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1376615914740518983,
+                    1370805074388844627
+                ],
+                "selector_content": "[   {     \"label\": \"Staff\",     \"description\": \"Signale un staff.\",     \"emoji\": \"\ud83d\udee0\ufe0f\",     \"roles_ping_ids\": [\"1370805074388844627\"]    },   {     \"label\": \"Membre\",     \"description\": \"Signale un membre.\",     \"emoji\": \"\ud83d\udc64\",     \"roles_ping_ids\": [\"1376615914740518983\"]   } ]"
+            },
+            {
+                "channel_id": 1409986128483713184,
+                "message_id": 1437127736547344396,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1376615914740518983,
+                    1370805074388844627
+                ],
+                "selector_content": "[   {     \"label\": \"Staff\",     \"description\": \"Signale un staff.\",     \"emoji\": \"\ud83d\udee0\ufe0f\",     \"roles_ping_ids\": [\"1431555745413075015\", \"1369374097724669982\", \"1375434162428837958\"],     \"roles_visibles_ids\": [\"1375434162428837958\"]   },   {     \"label\": \"Membre\",     \"description\": \"Signale un membre.\",     \"emoji\": \"\ud83d\udc64\",     \"roles_ping_ids\": [\"1431555745413075015\", \"1369374097724669982\", \"1377179805962997830\"],     \"roles_visibles_ids\": [\"1377179805962997830\"]   },   {     \"label\": \"Admin\",     \"description\": \"Signale un administrateur.\",     \"emoji\": \"\u26a0\ufe0f\",     \"roles_ping_ids\": [\"1431555745413075015\", \"1369374097724669982\", \"1418252359800459295\"],     \"roles_visibles_ids\": [\"1418252359800459295\"]   } ]"
+            },
+            {
+                "channel_id": 1409986039166144636,
+                "message_id": 1437128006916378625,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1376606011497910313
+                ],
+                "selector_content": "[   {     \"label\": \"Question\",     \"description\": \"Demande une question aux staff.\",     \"emoji\": \"\u2753\",     \"roles_ping_ids\": [\"1377542406752178240\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377542406752178240\", \"1418253233734025287\"]   },   {     \"label\": \"Suggestion\",     \"description\": \"Donne des suggestions pour le serveur.\",     \"emoji\": \"\ud83d\udca1\",     \"roles_ping_ids\": [\"1377542406752178240\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377542406752178240\", \"1418253233734025287\"]   },   {     \"label\": \"Demande d'aide\",     \"description\": \"Demande de l'aide au staff pour un sujet.\",     \"emoji\": \"\ud83c\udd98\",     \"roles_ping_ids\": [\"1377542406752178240\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377542406752178240\", \"1418253233734025287\"]   } ]"
+            },
+            {
+                "channel_id": 1410584944576565299,
+                "message_id": 1439363873097519401,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1404126851248558251
+                ],
+                "selector_content": "[   {     \"label\": \"Partenariat -\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte moins de membres que nous.\",     \"emoji\": \"\u2796\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   },   {     \"label\": \"Partenariat +\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte plus de membres que nous..\",     \"emoji\": \"\u2795\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   } ]"
+            },
+            {
+                "channel_id": 1410584944576565299,
+                "message_id": 1440017683897913545,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1404126851248558251
+                ],
+                "selector_content": "[   {     \"label\": \"Partenariat -\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte moins de membres que nous.\",     \"emoji\": \"\u2796\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   },   {     \"label\": \"Partenariat +\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte plus de membres que nous..\",     \"emoji\": \"\u2795\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   } ]"
+            },
+            {
+                "channel_id": 1410584944576565299,
+                "message_id": 1440017767817543785,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "s\u00e9lecteur",
+                "roles_visibles_ids": [
+                    1404126851248558251
+                ],
+                "selector_content": "[   {     \"label\": \"Partenariat -\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte moins de membres que nous.\",     \"emoji\": \"\u2796\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   },   {     \"label\": \"Partenariat +\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte plus de membres que nous..\",     \"emoji\": \"\u2795\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   } ]"
+            },
+            {
+                "channel_id": 1410584944576565299,
+                "message_id": 1440020192934760560,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1404126851248558251
+                ],
+                "selector_content": "[   {     \"label\": \"Partenariat -\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte moins de membres que nous.\",     \"emoji\": \"\u2796\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   },   {     \"label\": \"Partenariat +\",     \"description\": \"Pour les demandes de partenariat avec un serveur qui comporte plus de membres que nous..\",     \"emoji\": \"\u2795\",     \"roles_ping_ids\": [\"1400138276827828276\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1400138276827828276\"]   } ]"
+            },
+            {
+                "channel_id": 1410188491425579161,
+                "message_id": 1440092286292856832,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1376615925318684713
+                ],
+                "selector_content": "[   {     \"label\": \"R\u00e9cup\u00e8re\",     \"description\": \"R\u00e9cup\u00e8re un lot ou giveway.\",     \"emoji\": \"\ud83c\udf81\",     \"roles_ping_ids\": [\"1377544211221446736\", \"1399803136734138408\"]    },   {     \"label\": \"Organise-Animation\",     \"description\": \"Organise une animation avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544204485525514\"]   },   {     \"label\": \"Organise-Giveway\",     \"description\": \"Organise un giveway avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544207417213000\"]   } ]"
+            },
+            {
+                "channel_id": 1410188491425579161,
+                "message_id": 1441012404694683689,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1376615925318684713
+                ],
+                "selector_content": "[\n  {\n    \"label\": \"R\u00e9cup\u00e8re\",\n    \"description\": \"R\u00e9cup\u00e8re un lot ou giveaway.\",\n    \"emoji\": \"\ud83c\udf81\",\n    \"roles_ping_ids\": [\"1377544211221446736\", \"1399803136734138408\", \"1431555745413075015\", \"1369374097724669982\"],\n    \"roles_visibles_ids\": [\"1377544211221446736\", \"1399803136734138408\"]\n  },\n  {\n    \"label\": \"Organise-Animation\",\n    \"description\": \"Organise une animation avec le serveur.\",\n    \"emoji\": \"\ud83d\udccb\",\n    \"roles_ping_ids\": [\"1377544204485525514\", \"1431555745413075015\", \"1369374097724669982\"],\n    \"roles_visibles_ids\": [\"1377544204485525514\"]\n  },\n  {\n    \"label\": \"Organise-Giveway\",\n    \"description\": \"Organise un giveaway avec le serveur.\",\n    \"emoji\": \"\ud83d\udccb\",\n    \"roles_ping_ids\": [\"1377544207417213000\", \"1431555745413075015\", \"1369374097724669982\"],\n    \"roles_visibles_ids\": [\"1377544207417213000\"]\n  }\n]"
+            },
+            {
+                "channel_id": 1410188491425579161,
+                "message_id": 1441105532952907858,
+                "category_id": 1409985387593596959,
+                "roles_ping_ids": "",
+                "mode": "selector",
+                "roles_visibles_ids": [
+                    1376615925318684713
+                ],
+                "selector_content": "[   {     \"label\": \"R\u00e9cup\u00e8re\",     \"description\": \"R\u00e9cup\u00e8re un lot ou giveaway.\",     \"emoji\": \"\ud83c\udf81\",     \"roles_ping_ids\": [\"1377544211221446736\", \"1399803136734138408\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544211221446736\", \"1399803136734138408\"]   },   {     \"label\": \"Organise-Animation\",     \"description\": \"Organise une animation avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544204485525514\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544204485525514\"]   },   {     \"label\": \"Organise-Giveway\",     \"description\": \"Organise un giveaway avec le serveur.\",     \"emoji\": \"\ud83d\udccb\",     \"roles_ping_ids\": [\"1377544207417213000\", \"1431555745413075015\", \"1369374097724669982\"],     \"roles_visibles_ids\": [\"1377544207417213000\"]   } ]"
+            }
+        ],
+        "ticket_logs": {
+            "1369273866186395759": "1400942293237760151"
+        },
+        "autorole_panels": [
+            {
+                "channel_id": 1370347229587574865,
+                "message_id": 1440074957932466257,
+                "role_id": 1422519439131410523,
+                "texte_bouton": "Prend ton role",
+                "couleur_bouton": "success"
+            },
+            {
+                "channel_id": 1422108772175708161,
+                "message_id": 1441419564218056714,
+                "role_id": 1422519439131410523,
+                "texte_bouton": "Clique ici",
+                "couleur_bouton": "success"
+            },
+            {
+                "channel_id": 1433125863863488544,
+                "message_id": 1441804628231717035,
+                "role_id": 1377908560234811482,
+                "texte_bouton": "Take It !",
+                "couleur_bouton": "primary"
+            }
+        ],
+        "custom_pings": {
+            "qdj": "Notif question du jour : <@&1433400214533705748>",
+            "shiba": "# Shiba le goat",
+            "membres_portal": "<@&1426269358983872522>",
+            "goaty": "# <@1342603455621107724> le singe",
+            "meonix": "# <@1243206708604702791> l'ours polaire",
+            "eco": "Notification \u00e9conomie ----> <@&1422519439131410523>",
+            "membres": "Notification g\u00e9n\u00e9ral -----> <@&1370790513652797510>"
+        },
+        "welcome_channels": {
+            "1369273866186395759": "1370789306997669928"
+        },
+        "leave_channels": {
+            "1369273866186395759": "1370789341122531389"
+        },
+        "server_invites": {
+            "1369273866186395759": {
+                "3ykP4jF8gY": 0,
+                "4DHCRJNFD": 1,
+                "4J863YVHtp": 0,
+                "7DERP6Kue": 0,
+                "7nZr4zyubw": 15,
+                "9GGTmfNEXx": 7,
+                "9MbcDhsxTA": 4,
+                "AAa8uXeEXJ": 0,
+                "AHp3dkWwC": 0,
+                "Arhg4pXgtY": 0,
+                "BQAgjdgA8": 0,
+                "BsxSfughM": 2,
+                "Dv8J7FcjD": 1,
+                "F9BtJXFfp": 3,
+                "Jx44kH2DRa": 4,
+                "NU6zxaw6qk": 49,
+                "PD4j3ecTVV": 2,
+                "RNyG69tz77": 2,
+                "S6EamWdt5N": 1,
+                "SdFsf2bnFK": 0,
+                "TE84Rrr8DS": 179,
+                "Yb7Py35GAU": 118,
+                "ZhUHugsUwp": 1,
+                "ZqZGrTQ6w": 0,
+                "anRydVGua": 0,
+                "azNnBmWEdb": 7,
+                "dHNtECjmN9": 0,
+                "dhUttg4YnT": 3,
+                "eteBaX4gZ": 0,
+                "fJgYu6THp": 0,
+                "fV3hcVqWnD": 0,
+                "gCzgjC9KRH": 0,
+                "hQYgjwyApG": 0,
+                "jTM5n2VAs4": 11,
+                "jZWPFVcVK": 1,
+                "jpybB4ErHb": 0,
+                "kWcF8JRq4e": 11,
+                "m6mkUcB6aq": 1,
+                "mURNq9cThr": 83,
+                "mpg3PNG9q": 0,
+                "msxqPK3jxx": 0,
+                "pJVUDPGexB": 1,
+                "q2dsshKJ2P": 23,
+                "rbSQTSszu": 1,
+                "t2btqzqunG": 3,
+                "uTyeG85wm": 0,
+                "vzp9FTHQ2Q": 0,
+                "wA4C6NkCr6": 0,
+                "zykeTJx7gh": 0
+            },
+            "1426258510575960158": {
+                "5EgMrTJUZq": 37,
+                "6J3eQnaHTQ": 0,
+                "G4mcB2jmd8": 0,
+                "KeGf33dnNU": 17,
+                "MXgy2FQuh4": 2,
+                "Nqkzshv2e": 0,
+                "SaCEAEY4Y": 0,
+                "ZP5nTDCVM": 0,
+                "bk9CM47N4": 1,
+                "dq3EEUTc": 0,
+                "dqusa2PesV": 1,
+                "gugBWuhv8": 0,
+                "zFsjDa5ff": 0
+            }
+        },
+        "captcha_active": {
+            "1369273866186395759": true
+        },
+        "captcha_role": {
+            "1369273866186395759": "1419734082111275191"
+        },
+        "pending_captchas": {},
+        "captcha_channel": {
+            "1369273866186395759": "1419734089073688626"
+        },
+        "presence_sync_user_id": {},
+        "invite_stats": {},
+        "persistent_voice_channels": {
+            "1369273866186395759": "1437123828823232655"
+        },
+        "bot_status_config": {
+            "type": "watching",
+            "text": "MEONIX dort",
+            "url": null,
+            "presence": "idle"
+        },
+        "demote_roles": {
+            "1369273866186395759": [
+                1410876867656945786,
+                1422941190491344966,
+                1428348381184397423,
+                1377544198051598418,
+                1377349393652383764,
+                1377002552050061332,
+                1420349181788426281,
+                1377542403401187368,
+                1377179805962997830,
+                1377544207417213000,
+                1400138276827828276,
+                1377544204485525514,
+                1377542406752178240,
+                1377179818545774625,
+                1377544211221446736,
+                1420351915111354428,
+                1428353976893706242,
+                1420350994897830019,
+                1428357118163161203,
+                1430982417203597462,
+                1430978898161701129,
+                1430982273959854120,
+                1375432694359658507,
+                1404120761714610227,
+                1418254600108245133,
+                1418252396982698098,
+                1418253233734025287,
+                1375434162428837958,
+                1418252219756712069,
+                1418252210910789823,
+                1418252330683338993,
+                1418254976605753534,
+                1418252359800459295,
+                1369624747951784029,
+                1405965704905359371
+            ]
+        },
+        "member_inviter_map": {},
+        "invite_log_channel": {
+            "1369273866186395759": "1430155199439437937"
+        },
+        "captcha_log_channel": {
+            "1369273866186395759": "1428366482173329408"
+        },
+        "leveling": {
+            "1369273866186395759": {
+                "1243206708604702791": {
+                    "level": 100,
+                    "xp": 12080,
+                    "total_xp": 1911330,
+                    "last_message": 1765475273
+                },
+                "1342603455621107724": {
+                    "level": 53,
+                    "xp": 4047,
+                    "total_xp": 319397,
+                    "last_message": 1763933708
+                },
+                "959995198472093756": {
+                    "level": 11,
+                    "xp": 176,
+                    "total_xp": 5951,
+                    "last_message": 1763923003
+                },
+                "1300991676617199697": {
+                    "level": 11,
+                    "xp": 0,
+                    "total_xp": 5775,
+                    "last_message": 0
+                },
+                "1301813343912329222": {
+                    "level": 11,
+                    "xp": 0,
+                    "total_xp": 5775,
+                    "last_message": 0
+                },
+                "1410868967412600892": {
+                    "level": 11,
+                    "xp": 0,
+                    "total_xp": 5775,
+                    "last_message": 0
+                },
+                "1258430804300660857": {
+                    "level": 11,
+                    "xp": 0,
+                    "total_xp": 5775,
+                    "last_message": 0
+                },
+                "1142799148328955955": {
+                    "level": 11,
+                    "xp": 0,
+                    "total_xp": 5775,
+                    "last_message": 0
+                },
+                "1011280463626764371": {
+                    "level": 11,
+                    "xp": 19,
+                    "total_xp": 5794,
+                    "last_message": 1763734518
+                },
+                "1218537248816103554": {
+                    "level": 11,
+                    "xp": 40,
+                    "total_xp": 5815,
+                    "last_message": 1763922320
+                },
+                "1416859064108974160": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1415403368783806495": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1414367909135912981": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1028698230361423983": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1062413135430045786": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "569768526609383424": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1387799940234870885": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1379326155252830331": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "944011923761012867": {
+                    "level": 4,
+                    "xp": 175,
+                    "total_xp": 945,
+                    "last_message": 1763635377
+                },
+                "1328812870493802529": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1063540575808262214": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1357325237385166899": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1346217693736468570": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1264377748365774880": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1346957069248630837": {
+                    "level": 6,
+                    "xp": 38,
+                    "total_xp": 1663,
+                    "last_message": 1763927708
+                },
+                "1214908430444265542": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1350385134435827723": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "773591470941929523": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1417987287198859404": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "792437004628525067": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1242487572379205692": {
+                    "level": 0,
+                    "xp": 48,
+                    "total_xp": 48,
+                    "last_message": 1763554871
+                },
+                "1415317219067564052": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1398316739456008262": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1408181076026724496": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "842381829033164860": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1061647656935505950": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1274666466997702720": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1319087122208002140": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1380475699910934528": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1418326468647452885": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1015649864186609665": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "980967972254384148": {
+                    "level": 6,
+                    "xp": 43,
+                    "total_xp": 1668,
+                    "last_message": 1763807702
+                },
+                "1201206343755890789": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1202248607781367845": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "984865675770208297": {
+                    "level": 0,
+                    "xp": 19,
+                    "total_xp": 19,
+                    "last_message": 1763654776
+                },
+                "1234411692625235998": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1414362820732256256": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "478209909339455488": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1321524688719052843": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1427116127552667799": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1064175015928537159": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1377766283277500456": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1294329298630479996": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1310365091354644580": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1142882186308104323": {
+                    "level": 2,
+                    "xp": 2,
+                    "total_xp": 257,
+                    "last_message": 1763414159
+                },
+                "1399668268020797522": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1367225511352336488": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1082324803593175091": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1411469848910893056": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1287064321830027377": {
+                    "level": 16,
+                    "xp": 317,
+                    "total_xp": 14117,
+                    "last_message": 1763839575
+                },
+                "1398005641313910814": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "876718626567233577": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "929678805889585153": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1298329691937050696": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "823099506559287316": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1197285899386490943": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1131863204088254564": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1410304209655435277": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1236673957009297490": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1393710454638907555": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1411046944364691537": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1037476388200001627": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1139556084483375170": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1252914703462699011": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "638796193249361964": {
+                    "level": 16,
+                    "xp": 85,
+                    "total_xp": 13885,
+                    "last_message": 1763741480
+                },
+                "1294995954021437674": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763797788
+                },
+                "1332666886131028031": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "454304537826689064": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1256593138257104998": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1426345837432274956": {
+                    "level": 6,
+                    "xp": 336,
+                    "total_xp": 1961,
+                    "last_message": 1763920593
+                },
+                "1373467770209173504": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1424453823824400564": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1415644016157921323": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763454283
+                },
+                "1156645702244511917": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1280963941429940270": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "976178401985585173": {
+                    "level": 21,
+                    "xp": 278,
+                    "total_xp": 27228,
+                    "last_message": 1763752524
+                },
+                "1343464480994103396": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1147186473523748966": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1084512541025255556": {
+                    "level": 6,
+                    "xp": 253,
+                    "total_xp": 1878,
+                    "last_message": 1763560358
+                },
+                "1144342023088910357": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1154488206960623627": {
+                    "level": 6,
+                    "xp": 54,
+                    "total_xp": 1679,
+                    "last_message": 1763815754
+                },
+                "459690029065961472": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1340822593581875210": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1372199997944369243": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1267576208003039352": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1303699183571570732": {
+                    "level": 6,
+                    "xp": 23,
+                    "total_xp": 1648,
+                    "last_message": 1763402653
+                },
+                "1275915752955973642": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "334720284244443136": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1129441103402246334": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1410269171333464175": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1270379113861091328": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "792377401010159646": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1359266819726250296": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "936702862946357298": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "749359244825985176": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1412064097226195095": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1023239461959635115": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1203252462761545730": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1372126051672784908": {
+                    "level": 0,
+                    "xp": 15,
+                    "total_xp": 15,
+                    "last_message": 1763817514
+                },
+                "559925520700014613": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1382394945767342153": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1203057639836090398": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1328823046383075491": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1427698225632120932": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1081893792891817984": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1080147663380562000": {
+                    "level": 21,
+                    "xp": 0,
+                    "total_xp": 26950,
+                    "last_message": 0
+                },
+                "1242775374174097409": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1135592546458939483": {
+                    "level": 0,
+                    "xp": 19,
+                    "total_xp": 19,
+                    "last_message": 1763916408
+                },
+                "1205889540942995487": {
+                    "level": 0,
+                    "xp": 40,
+                    "total_xp": 40,
+                    "last_message": 1763580162
+                },
+                "1046065538331312189": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "831827347841744936": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1376549157627760781": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1317998958299058248": {
+                    "level": 7,
+                    "xp": 237,
+                    "total_xp": 2442,
+                    "last_message": 1763582431
+                },
+                "1208478919796334632": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1028341997771165797": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1248288106893807638": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "893052250342170636": {
+                    "level": 0,
+                    "xp": 59,
+                    "total_xp": 59,
+                    "last_message": 1763580115
+                },
+                "1143579669334065314": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1400977847870554276": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "728705666235236455": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "855084998897434664": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1397593789086044352": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1305121631391318109": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1424069034143383603": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1213898578611937316": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763809935
+                },
+                "1403302300566421585": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1378295547911471156": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1368261891075477607": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1306291794006245406": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "959785720900370462": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1124383700336001127": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "899733583533604924": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1404805618212012102": {
+                    "level": 0,
+                    "xp": 22,
+                    "total_xp": 22,
+                    "last_message": 1763914154
+                },
+                "1148606906764623872": {
+                    "level": 1,
+                    "xp": 151,
+                    "total_xp": 251,
+                    "last_message": 1763930588
+                },
+                "1097904634837880934": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1005235399339294880": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1030506725209554944": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "861937411398041601": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1156939064587599913": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "940379476154515467": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1299210507785601055": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1393872817656959026": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1024254346285830204": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "734814140995993671": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1008114109973282846": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1347672901666476192": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1070941568875364353": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1406801233792077864": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1397568424992964671": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1334487202876489791": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1410670503823151266": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1008802725485613167": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1003634397880274944": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1373367059064295544": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1231440399390871674": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1280482539475173436": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "869325224900956180": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1208722662281445386": {
+                    "level": 50,
+                    "xp": 279,
+                    "total_xp": 268654,
+                    "last_message": 1763822717
+                },
+                "1349471561379479697": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1171203411719491618": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1155534569815162880": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1193132854314545274": {
+                    "level": 8,
+                    "xp": 559,
+                    "total_xp": 3459,
+                    "last_message": 1765475568
+                },
+                "765640837504827444": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1037719475509809223": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1344120089011814410": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1381747273662332940": {
+                    "level": 6,
+                    "xp": 89,
+                    "total_xp": 1714,
+                    "last_message": 1763756537
+                },
+                "1426483308296147154": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1241470186184249376": {
+                    "level": 6,
+                    "xp": 0,
+                    "total_xp": 1625,
+                    "last_message": 0
+                },
+                "1114873530811686922": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1259916413699624972": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "996683205010788378": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1269731557539582087": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1356316733765456144": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1415728072824455271": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "905401214701830154": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "406639717598363658": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1180273667431727124": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1033642692539854878": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "985424649766731856": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "412923034681344001": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "1400021155334848573": {
+                    "level": 0,
+                    "xp": 0,
+                    "total_xp": 0,
+                    "last_message": 0
+                },
+                "793211840796426270": {
+                    "level": 0,
+                    "xp": 38,
+                    "total_xp": 38,
+                    "last_message": 1763403996
+                },
+                "1117105965825785926": {
+                    "level": 0,
+                    "xp": 15,
+                    "total_xp": 15,
+                    "last_message": 1763383171
+                },
+                "1409894471595855935": {
+                    "level": 0,
+                    "xp": 17,
+                    "total_xp": 17,
+                    "last_message": 1763383673
+                },
+                "1296988698407338015": {
+                    "level": 0,
+                    "xp": 25,
+                    "total_xp": 25,
+                    "last_message": 1763394593
+                },
+                "1352696999190855700": {
+                    "level": 0,
+                    "xp": 56,
+                    "total_xp": 56,
+                    "last_message": 1763584041
+                },
+                "1247408912307851274": {
+                    "level": 0,
+                    "xp": 40,
+                    "total_xp": 40,
+                    "last_message": 1763929580
+                },
+                "1129761582235263057": {
+                    "level": 3,
+                    "xp": 95,
+                    "total_xp": 570,
+                    "last_message": 1763919398
+                },
+                "1040362707418886234": {
+                    "level": 0,
+                    "xp": 82,
+                    "total_xp": 82,
+                    "last_message": 1763410697
+                },
+                "1037335269873037382": {
+                    "level": 0,
+                    "xp": 22,
+                    "total_xp": 22,
+                    "last_message": 1763412506
+                },
+                "1071432300929228891": {
+                    "level": 0,
+                    "xp": 21,
+                    "total_xp": 21,
+                    "last_message": 1763413466
+                },
+                "254981386061086721": {
+                    "level": 1,
+                    "xp": 73,
+                    "total_xp": 173,
+                    "last_message": 1763543403
+                },
+                "830449526200336435": {
+                    "level": 0,
+                    "xp": 60,
+                    "total_xp": 60,
+                    "last_message": 1763460610
+                },
+                "1402610063050408077": {
+                    "level": 1,
+                    "xp": 14,
+                    "total_xp": 114,
+                    "last_message": 1763582389
+                },
+                "1433802961565257818": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763471486
+                },
+                "1348820543343825004": {
+                    "level": 0,
+                    "xp": 19,
+                    "total_xp": 19,
+                    "last_message": 1763480274
+                },
+                "1406658632258556025": {
+                    "level": 5,
+                    "xp": 138,
+                    "total_xp": 1288,
+                    "last_message": 1763925342
+                },
+                "1418332148485722293": {
+                    "level": 0,
+                    "xp": 23,
+                    "total_xp": 23,
+                    "last_message": 1763490901
+                },
+                "1228375533851639859": {
+                    "level": 1,
+                    "xp": 59,
+                    "total_xp": 159,
+                    "last_message": 1763930440
+                },
+                "829059982442889227": {
+                    "level": 0,
+                    "xp": 63,
+                    "total_xp": 63,
+                    "last_message": 1763541908
+                },
+                "1209193150329921650": {
+                    "level": 0,
+                    "xp": 34,
+                    "total_xp": 34,
+                    "last_message": 1763568481
+                },
+                "1419236109938069527": {
+                    "level": 0,
+                    "xp": 43,
+                    "total_xp": 43,
+                    "last_message": 1763570807
+                },
+                "1236266649942888572": {
+                    "level": 0,
+                    "xp": 17,
+                    "total_xp": 17,
+                    "last_message": 1763573989
+                },
+                "1273089468877897850": {
+                    "level": 0,
+                    "xp": 61,
+                    "total_xp": 61,
+                    "last_message": 1763582429
+                },
+                "993571886661373982": {
+                    "level": 0,
+                    "xp": 21,
+                    "total_xp": 21,
+                    "last_message": 1763659236
+                },
+                "1239226262808039498": {
+                    "level": 0,
+                    "xp": 40,
+                    "total_xp": 40,
+                    "last_message": 1763660015
+                },
+                "1091738212306780212": {
+                    "level": 1,
+                    "xp": 23,
+                    "total_xp": 123,
+                    "last_message": 1763758378
+                },
+                "1336091346905206789": {
+                    "level": 1,
+                    "xp": 96,
+                    "total_xp": 196,
+                    "last_message": 1763758396
+                },
+                "1372657459734511729": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763811666
+                },
+                "932277000033411093": {
+                    "level": 3,
+                    "xp": 172,
+                    "total_xp": 647,
+                    "last_message": 1763928375
+                },
+                "1042839785481449582": {
+                    "level": 1,
+                    "xp": 14,
+                    "total_xp": 114,
+                    "last_message": 1763845217
+                },
+                "1316393034807508992": {
+                    "level": 0,
+                    "xp": 52,
+                    "total_xp": 52,
+                    "last_message": 1763855775
+                },
+                "1233133362705600672": {
+                    "level": 0,
+                    "xp": 63,
+                    "total_xp": 63,
+                    "last_message": 1763927670
+                },
+                "1380097204210892881": {
+                    "level": 0,
+                    "xp": 22,
+                    "total_xp": 22,
+                    "last_message": 1763928489
+                }
+            },
+            "1426258510575960158": {
+                "1243206708604702791": {
+                    "level": 2,
+                    "xp": 212,
+                    "total_xp": 467,
+                    "last_message": 1763854537
+                },
+                "1317998958299058248": {
+                    "level": 8,
+                    "xp": 812,
+                    "total_xp": 3712,
+                    "last_message": 1763921938
+                },
+                "1352696999190855700": {
+                    "level": 1,
+                    "xp": 24,
+                    "total_xp": 124,
+                    "last_message": 1763706583
+                },
+                "1066374621844209685": {
+                    "level": 0,
+                    "xp": 33,
+                    "total_xp": 33,
+                    "last_message": 1763402293
+                },
+                "1308774828320227338": {
+                    "level": 0,
+                    "xp": 36,
+                    "total_xp": 36,
+                    "last_message": 1763655285
+                },
+                "1097543291211366420": {
+                    "level": 1,
+                    "xp": 13,
+                    "total_xp": 113,
+                    "last_message": 1763919515
+                },
+                "1295656344879239218": {
+                    "level": 1,
+                    "xp": 15,
+                    "total_xp": 115,
+                    "last_message": 1763853455
+                },
+                "959995198472093756": {
+                    "level": 1,
+                    "xp": 55,
+                    "total_xp": 155,
+                    "last_message": 1763922979
+                },
+                "861937411398041601": {
+                    "level": 0,
+                    "xp": 36,
+                    "total_xp": 36,
+                    "last_message": 1763405069
+                },
+                "1040362707418886234": {
+                    "level": 1,
+                    "xp": 67,
+                    "total_xp": 167,
+                    "last_message": 1763410301
+                },
+                "866020774320799754": {
+                    "level": 1,
+                    "xp": 31,
+                    "total_xp": 131,
+                    "last_message": 1763410793
+                },
+                "1028341997771165797": {
+                    "level": 0,
+                    "xp": 73,
+                    "total_xp": 73,
+                    "last_message": 1763493638
+                },
+                "1244279359829839969": {
+                    "level": 0,
+                    "xp": 42,
+                    "total_xp": 42,
+                    "last_message": 1763830216
+                },
+                "1342603455621107724": {
+                    "level": 3,
+                    "xp": 215,
+                    "total_xp": 690,
+                    "last_message": 1763930748
+                },
+                "1296988698407338015": {
+                    "level": 1,
+                    "xp": 16,
+                    "total_xp": 116,
+                    "last_message": 1763907291
+                },
+                "1301266776088383621": {
+                    "level": 0,
+                    "xp": 42,
+                    "total_xp": 42,
+                    "last_message": 1763577677
+                },
+                "1209193150329921650": {
+                    "level": 3,
+                    "xp": 97,
+                    "total_xp": 572,
+                    "last_message": 1763576624
+                },
+                "1273089468877897850": {
+                    "level": 2,
+                    "xp": 19,
+                    "total_xp": 274,
+                    "last_message": 1763582205
+                },
+                "1426483308296147154": {
+                    "level": 1,
+                    "xp": 26,
+                    "total_xp": 126,
+                    "last_message": 1763620587
+                },
+                "1344082150261133332": {
+                    "level": 1,
+                    "xp": 112,
+                    "total_xp": 212,
+                    "last_message": 1763761981
+                },
+                "1372657459734511729": {
+                    "level": 0,
+                    "xp": 63,
+                    "total_xp": 63,
+                    "last_message": 1763816096
+                },
+                "1209586640935329793": {
+                    "level": 0,
+                    "xp": 82,
+                    "total_xp": 82,
+                    "last_message": 1763912598
+                },
+                "939274211489378404": {
+                    "level": 0,
+                    "xp": 18,
+                    "total_xp": 18,
+                    "last_message": 1763850552
+                },
+                "1316393034807508992": {
+                    "level": 1,
+                    "xp": 49,
+                    "total_xp": 149,
+                    "last_message": 1763855385
+                },
+                "549692704473481256": {
+                    "level": 1,
+                    "xp": 97,
+                    "total_xp": 197,
+                    "last_message": 1763906217
+                },
+                "1386798931320770711": {
+                    "level": 1,
+                    "xp": 123,
+                    "total_xp": 223,
+                    "last_message": 1763912536
+                },
+                "1111021690730856518": {
+                    "level": 0,
+                    "xp": 16,
+                    "total_xp": 16,
+                    "last_message": 1763912035
+                }
+            }
+        },
+        "level_rewards": {
+            "1369273866186395759": {
+                "5": "1374068760989798421",
+                "10": "1374068868456382515",
+                "15": "1374069007895892189",
+                "20": "1374069118554210404",
+                "25": "1374069234224599201",
+                "30": "1374069322015703121",
+                "35": "1374069393872654457",
+                "40": "1374069578090414120",
+                "45": "1374073037510410322",
+                "50": "1374073168251060415",
+                "100": "1387695043568996492"
+            }
+        },
+        "level_up_channel": {
+            "1369273866186395759": "1370793146002444400"
+        },
+        "eco_allowed_users": [
+            1342603455621107724,
+            1193132854314545274,
+            1129761582235263057,
+            1406658632258556025,
+            1208722662281445386,
+            984865675770208297,
+            1416859064108974160,
+            1415403368783806495,
+            1414367909135912981,
+            1028698230361423983,
+            1062413135430045786,
+            569768526609383424,
+            1387799940234870885,
+            1379326155252830331,
+            944011923761012867,
+            1328812870493802529,
+            1063540575808262214,
+            1357325237385166899,
+            959995198472093756,
+            1264377748365774880,
+            1346957069248630837,
+            1214908430444265542,
+            1350385134435827723,
+            773591470941929523,
+            1417987287198859404,
+            792437004628525067,
+            1042839785481449582,
+            1242487572379205692,
+            1239226262808039498,
+            1415317219067564052,
+            1300991676617199697,
+            932277000033411093,
+            1398316739456008262,
+            1408181076026724496,
+            842381829033164860,
+            1061647656935505950,
+            1274666466997702720,
+            1319087122208002140,
+            1380475699910934528,
+            1418326468647452885,
+            1015649864186609665,
+            980967972254384148,
+            1352696999190855700,
+            1201206343755890789,
+            1202248607781367845,
+            1071432300929228891,
+            1234411692625235998,
+            1414362820732256256,
+            478209909339455488,
+            1316393034807508992,
+            1321524688719052843,
+            1228375533851639859,
+            1427116127552667799,
+            1064175015928537159,
+            1377766283277500456,
+            1294329298630479996,
+            1310365091354644580,
+            1142882186308104323,
+            1399668268020797522,
+            1367225511352336488,
+            1082324803593175091,
+            1411469848910893056,
+            1287064321830027377,
+            1398005641313910814,
+            876718626567233577,
+            929678805889585153,
+            1336091346905206789,
+            1298329691937050696,
+            823099506559287316,
+            1197285899386490943,
+            1131863204088254564,
+            1410304209655435277,
+            1236673957009297490,
+            1393710454638907555,
+            1411046944364691537,
+            1037476388200001627,
+            1139556084483375170,
+            1252914703462699011,
+            638796193249361964,
+            1294995954021437674,
+            1332666886131028031,
+            454304537826689064,
+            1301813343912329222,
+            1372657459734511729,
+            1256593138257104998,
+            1426345837432274956,
+            1419236109938069527,
+            1373467770209173504,
+            1424453823824400564,
+            1415644016157921323,
+            1156645702244511917,
+            1409894471595855935,
+            1280963941429940270,
+            1209193150329921650,
+            976178401985585173,
+            1343464480994103396,
+            1147186473523748966,
+            1084512541025255556,
+            1144342023088910357,
+            1154488206960623627,
+            459690029065961472,
+            1410868967412600892,
+            1258430804300660857,
+            1340822593581875210,
+            1372199997944369243,
+            1267576208003039352,
+            1303699183571570732,
+            1275915752955973642,
+            334720284244443136,
+            1129441103402246334,
+            1410269171333464175,
+            1402610063050408077,
+            1243206708604702791,
+            1270379113861091328,
+            1298620597412171808,
+            1359266819726250296,
+            936702862946357298,
+            1091738212306780212,
+            749359244825985176,
+            1412064097226195095,
+            1023239461959635115,
+            1203252462761545730,
+            254981386061086721,
+            1372126051672784908,
+            559925520700014613,
+            1382394945767342153,
+            1203057639836090398,
+            1328823046383075491,
+            1427698225632120932,
+            1081893792891817984,
+            1080147663380562000,
+            1242775374174097409,
+            1135592546458939483,
+            1205889540942995487,
+            1046065538331312189,
+            1040362707418886234,
+            831827347841744936,
+            1376549157627760781,
+            1317998958299058248,
+            1208478919796334632,
+            1028341997771165797,
+            1247408912307851274,
+            1248288106893807638,
+            893052250342170636,
+            1143579669334065314,
+            1400977847870554276,
+            728705666235236455,
+            855084998897434664,
+            1397593789086044352,
+            1305121631391318109,
+            1424069034143383603,
+            1213898578611937316,
+            1403302300566421585,
+            1142799148328955955,
+            1368261891075477607,
+            1011280463626764371,
+            1306291794006245406,
+            959785720900370462,
+            899733583533604924,
+            1404805618212012102,
+            1148606906764623872,
+            1097904634837880934,
+            1005235399339294880,
+            1273089468877897850,
+            1030506725209554944,
+            861937411398041601,
+            1156939064587599913,
+            940379476154515467,
+            1299210507785601055,
+            1393872817656959026,
+            1024254346285830204,
+            734814140995993671,
+            1008114109973282846,
+            1347672901666476192,
+            1070941568875364353,
+            1218537248816103554,
+            1406801233792077864,
+            1397568424992964671,
+            1334487202876489791,
+            1410670503823151266,
+            1008802725485613167,
+            1003634397880274944,
+            1373367059064295544,
+            1231440399390871674,
+            1280482539475173436,
+            869325224900956180,
+            1171203411719491618,
+            1155534569815162880,
+            765640837504827444,
+            1037719475509809223,
+            1344120089011814410,
+            1381747273662332940,
+            1182757066348183582,
+            1426483308296147154,
+            1241470186184249376,
+            1114873530811686922,
+            1259916413699624972,
+            996683205010788378,
+            1269731557539582087,
+            1356316733765456144,
+            829059982442889227,
+            1415728072824455271,
+            905401214701830154,
+            406639717598363658,
+            1180273667431727124,
+            1033642692539854878,
+            985424649766731856,
+            412923034681344001,
+            1433802961565257818,
+            1400021155334848573,
+            1233133362705600672
+        ],
+        "rob_settings": {
+            "cooldown": 3600,
+            "percent": 70,
+            "success_rate": 75
+        },
+        "daily_rewards": {
+            "work": {
+                "min_amount": 1000,
+                "max_amount": 3000
+            },
+            "salut": {
+                "min_amount": 2000,
+                "max_amount": 5000
+            },
+            "luck": {
+                "chance": 50,
+                "sum_value": 500
+            }
+        }
+    },
+    "muzzle_users": {},
+    "censor_users": {}
+}
